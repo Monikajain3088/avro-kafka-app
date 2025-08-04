@@ -24,7 +24,7 @@ const run = async () => {
     const producer = kafka.producer();
     await producer.connect();
 
-    // Register Avro schema
+    // Register Avro schema test
     const { id } = await registry.register({ type: SchemaType.AVRO, schema: JSON.stringify(schema) });
 
     const payload = { id: 1, name: 'Monika', email: 'monika@example.com' };
